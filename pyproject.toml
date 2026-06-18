@@ -1,0 +1,11 @@
+[project]
+name = "adventure_works"
+version = "0.1.0"
+description = "Mi proyecto de análisis de datos"
+authors = [
+    {name = "Leonel Mayorga López"}
+]
+
+dependencies = [
+    "pandas"
+]
